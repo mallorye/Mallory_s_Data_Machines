@@ -1,8 +1,7 @@
 
-## COMP 4433 Final Project
 ### **AI & the Labor Market: An Interactive Occupation Exposure Dashboard**
 #### Mallory Berg
-
+##### Prepared as a final project for COMP 4433 Data Visualization at the University of Denver
 
 
 This dashboard aims to allow users to explore how AI is currently impacting occupations across the U.S. economy.
@@ -22,7 +21,7 @@ The cells in the Appendix load seven source files, join them, and produce two an
 - **`occupation_table.csv`** — One row per occupation (756 rows). Contains exposure scores, wages, job forecasts, theoretical automation probability, and occupational group.
 - **`task_table.csv`** — One row per task × occupation (19,537 rows). Contains task descriptions, AI penetration, speedup metrics, autonomy scores, and the parent occupation's exposure score.
 
-These CSVs are included with this submission and are sufficient to run the script for the dashboard. To run from the original data, run the code in the Appendix which draws from the folders economic_index and oesm24in4
+These CSVs are included with this repo and are sufficient to run the script for the dashboard. To run from the original data, run the code in the Appendix which draws from the folders economic_index and oesm24in4
 
 #### Data Sources
 
@@ -40,11 +39,6 @@ These CSVs are included with this submission and are sufficient to run the scrip
 **From the Bureau of Labor Statistics:**
 
 7. **OES National by Sector** (May 2024) — Employment counts and wages crossing occupations with NAICS industry sectors.
-
-
-Just a note: my zip was too big to upload so I just uploaded this file individually - you can remove the file name before it.
-oes = pd.read_excel("oesm24in4/natsector_M2024_dl.xlsx")
-
 
 
 ### Data Dictionary
